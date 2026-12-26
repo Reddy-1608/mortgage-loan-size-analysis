@@ -19,9 +19,9 @@ Why do borrowers in the same market get very different mortgage amounts? This pr
 - Income and debt to income ratio matter less for the size of the loan. They act mainly as qualification checks.
 - All five drivers in the model are statistically significant (p < 0.05).
 
-![Which factors change loan size the most](images/chart_3.png)
+![Which factors change loan size the most](images/loan_size_drivers.png)
 
-![Correlation matrix of loan amount and key drivers](images/chart_2.png)
+![Correlation matrix of loan amount and key drivers](images/correlation_matrix.png)
 
 ## Approach (CRISP-DM)
 
